@@ -1,0 +1,7 @@
+Cartografía: Natural Earth 1:110m, dominio público. https://www.naturalearthdata.com/about/terms-of-use/
+GeoJSON: https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson
+Tierralta: https://www.geodatos.net/coordenadas/colombia/tierralta
+Tumaco: https://es.wikipedia.org/wiki/Tumaco
+Mapiripán: https://ipse.gov.co/documentos_cmn/documentos/informes_mensuales_de_telemetria/2024/INFORME_MENSUAL_DE_TELEMETRIA_DICIEMBRE_DEL_2024.pdf
+Barranquilla: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/91998
+Referencias consultadas el 2 de diciembre de 2026. Coordenadas de referencia municipal: no ubicaciones exactas de instituciones o instalaciones de la empresa. Mapiripán representa un proyecto que abarca cinco municipios.

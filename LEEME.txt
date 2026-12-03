@@ -1,0 +1,11 @@
+Territorio Vivo — propuesta con mapa interactivo y movimiento.
+Abre index.html sin instalación ni conexión a Internet.
+Cinco páginas: Inicio, Nosotros, Servicios, Proyectos, Contacto.
+Mapa: selecciona puntos o botones; acerca, aleja, restablece o arrastra. Navegable con teclado.
+Movimiento reducido: preferencia del sistema o botón del mapa; sin bucles.
+El formulario es de demostración: no envía ni guarda datos.
+Fuentes y límites del mapa: FUENTES-MAPA.txt.
+
+Actualización interactiva: portada con navegación persistente y sección activa; páginas interiores conservadas. Validación junto a cada campo y confirmación local de prueba, sin envío. Abrir index.html.
+
+Arquitectura vigente: Inicio breve; Empresa, Servicios, Proyectos y Contacto en páginas propias. Configuración de contacto: site-config.js. Instrucciones: IMPLEMENTACION.md. Evidencia y límites de revisión: REVISION.md.
